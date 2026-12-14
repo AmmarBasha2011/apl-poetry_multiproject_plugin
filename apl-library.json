@@ -1,0 +1,20 @@
+{
+  "name": "poetry_multiproject_plugin",
+  "package": "poetry-multiproject-plugin",
+  "version": "1.0.0",
+  "title": "مكتبة poetry_multiproject_plugin للغة APL",
+  "description": "مكتبة poetry_multiproject_plugin للغة APL. كلمات عربية للغة APL تلف حزمة poetry_multiproject_plugin.",
+  "entry": "poetry_multiproject_plugin_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "poetry-multiproject-plugin"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "poetry_multiproject_plugin"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-poetry_multiproject_plugin"
+}
