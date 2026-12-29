@@ -1,3 +1,5 @@
+Last updated: 2026-12-14
+
 # مكتبة poetry_multiproject_plugin للغة APL
 
 مكتبة poetry_multiproject_plugin للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `poetry_multiproject_plugin`.
